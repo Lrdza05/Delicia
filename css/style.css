@@ -23,10 +23,11 @@ html {
 
 /*Colores del estilo para desarrollo*/
 :root{
---white: #f1f1f1;
---brown: #595044;
---orange: #F0E5C9;
---blue: #eeead3; 
+--white: #FFF4EF;
+--brown: #F2D8D2;
+--orange: #B87578;
+--darkbrown: #633D3D;
+
 }
 /*Configuración body y barra de navegación*/
 
@@ -34,7 +35,7 @@ html {
 
 body {
     min-width: 320px;
-    background: var(--brown);
+    background: var(--darkbrown);
     color: var(--azul);
     font-family: "Merriweather", serif;
     -webkit-font-smoothing: antialiased;
@@ -60,7 +61,7 @@ button {
   justify-content: space-between;
   position: relative;
   z-index: 20;
-  background: var(--blue);
+  background: var(--white);
 }
 
 
@@ -96,7 +97,7 @@ button {
 
 .main-nav__link:hover,
 .main-nav__link:focus-visible {
-  color: #e5a31f;
+  color: #b6460a;
 }
 
 
@@ -142,7 +143,7 @@ button {
   min-width: 180px;
   padding: 18px;
   background: #e0dada;
-  border: 1px solid #353535;
+  border: 1px solid #d07916;
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -209,8 +210,8 @@ button {
   right: 0;
   margin: 0;
   padding: 0.8rem;
-  background: #e3d9b0;
-  color: #5f290a;
+  background: #fdfdfd;
+  color: #121212;
   font-weight: 1000;
   text-align: center;
   line-height: 1.7;
@@ -230,7 +231,7 @@ button {
   border-radius: 50%;
   cursor: pointer;
   font-size: 1rem;
-  color: #333;
+  color: #d6b1b1;
   transition: background 0.3s ease;
 }
 
@@ -274,6 +275,75 @@ button {
 .carousel-dot.active {
   background:rgba(247, 244, 244, 0.2);
 }
+
+/*       SECCION DE PRODUCTOS DELICA       */
+section {padding: 
+  .7rem 0; }
+
+
+.section-menu-Delicia { text-align: center;
+  max-width: 1800px; 
+  margin-bottom: 2rem;
+padding: 1rem 2rem;
+color:#fffdfd; }
+
+.section-menu-Delicia h2 {
+   font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-top: .3rem; 
+  color:rgb(248, 248, 248)}
+
+.category-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+  padding: 0.5rem;
+  margin-bottom: 2.5rem;
+  background: #D9A6A0     ;
+  border: 1px solid rgba(220, 233, 244, 0.12);
+  border-radius: 0px;
+  box-shadow: 0 10px 28px rgba(252, 252, 252, 0.06);
+}
+
+
+.category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--brown);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+
+.category-pill:hover {
+  background: var(--white);
+}
+
+
+.category-pill.is-active {
+  background: var(--brown);
+  color: var(--darkbrown);
+}
+
+
+
+
+
+
+
+
+
+
+
 
 /*FOOTER*/
 .footer-magnolia {
